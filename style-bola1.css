@@ -459,7 +459,7 @@ summary:focus-visible {
   display: block;
 }
 
-.contact-list {
+.connect-box {
   margin: 0.85rem 0 0;
   padding: 0.95rem 1.2rem;
   border: 0.15rem solid var(--brown);
@@ -467,7 +467,7 @@ summary:focus-visible {
   box-shadow: var(--sticker);
 }
 
-.contact-list p {
+.connect-box p {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -475,7 +475,7 @@ summary:focus-visible {
   margin: 0 0 0.65rem;
 }
 
-.contact-list p:last-child {
+.connect-box p:last-child {
   margin-bottom: 0;
 }
 
